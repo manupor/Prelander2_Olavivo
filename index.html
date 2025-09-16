@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, maximum-scale=1.0">
+    <title>Casino Hit Slot - Win Big!</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="preloader-content">
+            <img src="freepik__regulaciones-e-impuestos-para-todos-los-casinos__6961.png" alt="Casino Loading" class="preloader-image">
+            <div class="preloader-text">Loading Casino...</div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+        <div class="preloader-icons"></div>
+    </div>
+
+    <div class="casino-container">
+        
+        <!-- Main content -->
+        <div class="main-content">
+
+            <!-- Title and Subtitle -->
+            <div class="header-section">
+                <h1 class="main-title">🎰 MEGA CASINO WINS AWAIT! 🎰</h1>
+                <p class="subtitle">Join thousands of winners playing the hottest slots of 2025!</p>
+                <div id="bonusTimer" class="bonus-timer"></div>
+            </div>
+
+            <!-- 3-Line Rollover Game -->
+            <div class="rollover-container">
+                <div class="rollover-game">
+                    <div class="rollover-display">
+                        <div class="rollover-line" id="line1">
+                            <div class="rollover-symbol" id="symbol1-1">
+                                <img src="Asset 10.svg" alt="Symbol" class="rollover-icon">
+                            </div>
+                            <div class="rollover-symbol" id="symbol1-2">
+                                <img src="Asset 3.svg" alt="Symbol" class="rollover-icon">
+                            </div>
+                            <div class="rollover-symbol" id="symbol1-3">
+                                <img src="Asset 4.svg" alt="Symbol" class="rollover-icon">
+                            </div>
+                        </div>
+                        
+                        <div class="rollover-line" id="line2">
+                            <div class="rollover-symbol" id="symbol2-1">
+                                <img src="Asset 2.svg" alt="Symbol" class="rollover-icon">
+                            </div>
+                            <div class="rollover-symbol" id="symbol2-2">
+                                <img src="Asset 5.svg" alt="Symbol" class="rollover-icon">
+                            </div>
+                            <div class="rollover-symbol" id="symbol2-3">
+                                <img src="Asset 6.svg" alt="Symbol" class="rollover-icon">
+                            </div>
+                        </div>
+                        
+                        <div class="rollover-line" id="line3">
+                            <div class="rollover-symbol" id="symbol3-1">
+                                <img src="Asset 4.svg" alt="Symbol" class="rollover-icon">
+                            </div>
+                            <div class="rollover-symbol" id="symbol3-2">
+                                <img src="Asset 10.svg" alt="Symbol" class="rollover-icon">
+                            </div>
+                            <div class="rollover-symbol" id="symbol3-3">
+                                <img src="Asset 3.svg" alt="Symbol" class="rollover-icon">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="rollover-controls">
+                        <button class="spin-button" id="rolloverSpin">ROLL TO WIN!</button>
+                        <div class="win-display" id="rolloverWin"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Side prize displays with SVG assets -->
+            <div class="side-prizes">
+                <div class="side-prize left hover-scale">
+                    <img src="Asset 4.svg" alt="Diamond" class="prize-icon">
+                    <span class="label">MID</span>
+                    <span class="amount">5,000</span>
+                </div>
+                <div class="side-prize right hover-scale">
+                    <img src="Asset 3.svg" alt="Clover" class="prize-icon">
+                    <span class="label">MIN</span>
+                    <span class="amount">2,000</span>
+                </div>
+            </div>
+
+            <!-- Call to action -->
+            <div class="cta-section">
+                
+                <div class="features">
+                    <div class="feature hover-bounce">
+                        <div class="feature-icon-wrapper">
+                            <img src="Asset 10.svg" alt="Instant Payouts" class="feature-icon">
+                        </div>
+                        <span>Instant Payouts</span>
+                    </div>
+                    <div class="feature hover-bounce">
+                        <div class="feature-icon-wrapper">
+                            <img src="Asset 4.svg" alt="Welcome Bonus" class="feature-icon">
+                        </div>
+                        <span>Welcome Bonus</span>
+                    </div>
+                    <div class="feature hover-bounce">
+                        <div class="feature-icon-wrapper">
+                            <img src="Asset 2.svg" alt="24/7 Support" class="feature-icon">
+                        </div>
+                        <span>24/7 Support</span>
+                    </div>
+                </div>
+
+                <button class="cta-button" id="playNowBtn">
+                    <img src="Asset 2.svg" alt="Fire" class="cta-icon">
+                    <span class="button-text">PLAY NOW & WIN BIG!</span>
+                    <span class="button-glow"></span>
+                    <img src="Asset 2.svg" alt="Fire" class="cta-icon">
+                </button>
+
+                <p class="disclaimer">18+ Only. Gamble Responsibly. Terms & Conditions Apply.</p>
+            </div>
+        </div>
+
+        <!-- Floating elements for animation -->
+        <div class="floating-coins">
+            <img src="Asset 10.svg" alt="Floating Coin" class="floating-svg-coin">
+            <img src="Asset 3.svg" alt="Floating Clover" class="floating-svg-clover">
+            <img src="Asset 4.svg" alt="Floating Diamond" class="floating-svg-diamond">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

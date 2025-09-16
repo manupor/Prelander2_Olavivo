@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 322.48 362.28">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#radial-gradient);
+      }
+
+      .cls-1, .cls-2, .cls-3 {
+        fill-rule: evenodd;
+      }
+
+      .cls-2 {
+        fill: url(#New_Gradient_Swatch_74);
+        mix-blend-mode: screen;
+      }
+
+      .cls-4 {
+        isolation: isolate;
+      }
+
+      .cls-3 {
+        fill: url(#New_Gradient_Swatch_86);
+      }
+    </style>
+    <radialGradient id="New_Gradient_Swatch_86" data-name="New Gradient Swatch 86" cx="118.48" cy="-34.61" fx="118.48" fy="-34.61" r="502.43" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#b1c6f2"/>
+    </radialGradient>
+    <radialGradient id="New_Gradient_Swatch_74" data-name="New Gradient Swatch 74" cx="86.6" cy="-53.86" fx="86.6" fy="-53.86" r="428.21" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#000"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient" cx="132.73" cy="4.91" fx="132.73" fy="4.91" r="365.19" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff1012"/>
+      <stop offset="1" stop-color="#940000"/>
+    </radialGradient>
+  </defs>
+  <g class="cls-4">
+    <g id="Layer_2" data-name="Layer 2">
+      <g id="Layer_1-2" data-name="Layer 1">
+        <g>
+          <g>
+            <path class="cls-3" d="M166.79,2.48l146.4,84.52c8.86,5.12,11.92,16.55,6.81,25.42l-138.9,240.57c-5.12,8.86-16.55,11.93-25.42,6.81L9.29,275.28c-8.86-5.12-11.93-16.55-6.81-25.42L141.37,9.29c5.12-8.86,16.55-11.93,25.41-6.81h0Z"/>
+            <path class="cls-2" d="M313.19,87L166.79,2.48c-8.86-5.12-20.3-2.05-25.41,6.81L45.09,176.07l243.07-8.49,31.85-55.16c5.12-8.86,2.05-20.3-6.81-25.42h0Z"/>
+          </g>
+          <path class="cls-1" d="M214.01,211.61c-.96-13.65-2.89-30.63-5.67-48.83-2.79-18.2-5.98-34.69-9.07-47.51-12.64,3.73-28.52,9.21-45.68,15.9-17.16,6.69-32.83,13.51-45.13,19.5.96,13.65,2.89,30.63,5.68,48.83,2.79,18.2,5.98,34.69,9.07,47.51,12.64-3.73,28.52-9.21,45.68-15.9,17.16-6.69,32.83-13.51,45.13-19.5ZM152.2,72.17c3.72-1.1,8.39-2.71,13.44-4.68,5.05-1.97,9.66-3.98,13.28-5.74-.28-4.02-.85-9.01-1.67-14.37-.82-5.36-1.76-10.21-2.67-13.98-3.72,1.1-8.39,2.71-13.44,4.68-5.05,1.97-9.66,3.98-13.28,5.74.28,4.02.85,9.01,1.67,14.37.82,5.36,1.76,10.21,2.67,13.98ZM170.28,290.11c-3.72,1.1-8.39,2.71-13.44,4.68-5.05,1.97-9.66,3.98-13.28,5.74.29,4.02.85,9.01,1.67,14.37.82,5.36,1.76,10.21,2.67,13.98,3.72-1.1,8.39-2.71,13.44-4.68,5.05-1.97,9.66-3.98,13.28-5.74-.28-4.02-.85-9.01-1.67-14.37-.82-5.36-1.76-10.21-2.67-13.98Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

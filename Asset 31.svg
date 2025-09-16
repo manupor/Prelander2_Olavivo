@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 6.39 13.52">
+  <defs>
+    <style>
+      .cls-1 {
+        isolation: isolate;
+      }
+
+      .cls-2 {
+        fill: url(#linear-gradient);
+        fill-rule: evenodd;
+        mix-blend-mode: screen;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="8.12" y1="11.01" x2="-.52" y2="2.37" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#000"/>
+      <stop offset="1" stop-color="#e66400"/>
+    </linearGradient>
+  </defs>
+  <g class="cls-1">
+    <g id="Layer_2" data-name="Layer 2">
+      <g id="Layer_1-2" data-name="Layer 1">
+        <path class="cls-2" d="M2.62,0c1.89.19,2.58,2.8,3.24,6.58.67,3.78.87,6.71-.48,6.92-1.35.22-4.17-3.08-5.09-6.59C-.63,3.41.74-.18,2.62,0h0Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
